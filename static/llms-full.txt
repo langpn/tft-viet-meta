@@ -93,6 +93,12 @@
 - Tướng chống chịu Amumu (Giáp Máu Warmog, Áo Choàng Gai, Vuốt Rồng)
 - Lối chơi 4-Cost Fast 8 (HARD)
 
+### [B] Defender Cassio
+- Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-defender-cassio
+- Tướng gánh chính Cassiopeia (Ngọn Giáo Shojin, Kiếm Súng Hextech, Quyền Trượng Thiên Thần)
+- Tướng chống chịu Rammus (Nỏ Sét, Áo Choàng Lửa, Trái Tim Kiên Định)
+- Lối chơi 3-Cost Reroll (EASY)
+
 ### [B] Warwick Ravager
 - Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-warwick-rr
 - Tướng gánh chính Warwick (Móng Vuốt Sterak, Quyền Năng Khổng Lồ, Ngọn Giáo Shojin)
@@ -128,12 +134,6 @@
 - Tướng gánh chính Malphite (Thú Tượng Thạch Giáp, Giáp Máu Warmog, Vương Miện Hoàng Gia)
 - Tướng chống chịu Soraka (Mũ Phù Thủy Rabadon, Mũ Thích Nghi, Găng Bảo Thạch)
 - Lối chơi 4-Cost Fast 8 (MEDIUM)
-
-### [B] Defender Cassio
-- Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-defender-cassio
-- Tướng gánh chính Cassiopeia (Ngọn Giáo Shojin, Kiếm Súng Hextech, Quyền Trượng Thiên Thần)
-- Tướng chống chịu Rammus (Nỏ Sét, Áo Choàng Lửa, Trái Tim Kiên Định)
-- Lối chơi 3-Cost Reroll (EASY)
 
 ### [B] 6 Juggernaut AD
 - Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-6-juggernaut-ap-copy
