@@ -231,6 +231,12 @@
 - Tướng chống chịu Malphite (Giáp Máu Warmog, Thú Tượng Thạch Giáp, Vương Miện Hoàng Gia)
 - Lối chơi 4-Cost Fast 8 (MEDIUM)
 
+### [X] Mama Faek
+- Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-mama-faek
+- Tướng gánh chính Mama Beak (Ấn Tiên Linh, Cuồng Đao Guinsoo, Quyền Năng Khổng Lồ)
+- Tướng chống chịu Hecarim (Lời Thề Hộ Vệ, Giáp Máu Warmog, Giáp Tâm Linh)
+- Lối chơi 3-Cost Reroll (MEDIUM)
+
 ### [X] Solar Eclipse
 - Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-solar-eclipse
 - Tướng gánh chính Aphelios (Thịnh Nộ Thủy Quái, Cuồng Đao Guinsoo, Cung Xanh)
@@ -266,12 +272,6 @@
 - Tướng gánh chính Fiddlesticks (Giáp Máu Warmog, Áo Choàng Lửa, Giáp Tâm Linh)
 - Tướng chống chịu Kha'Zix (Ấn Tàn Phá)
 - Lối chơi Fast 9 (HARD)
-
-### [X] Mama Faek
-- Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-mama-faek
-- Tướng gánh chính Mama Beak (Ấn Tiên Linh, Cuồng Đao Guinsoo, Quyền Năng Khổng Lồ)
-- Tướng chống chịu Hecarim (Lời Thề Hộ Vệ, Giáp Máu Warmog, Giáp Tâm Linh)
-- Lối chơi 3-Cost Reroll (MEDIUM)
 
 ### [X] Moo-nara
 - Link https://tft.langpn.xyz/tierlist/comps?comp=set-18-moo-nara
